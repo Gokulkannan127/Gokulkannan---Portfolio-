@@ -21,6 +21,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  verification: {
+    google: "2SGaKxb4nvjnNSYbEpMGIPuLfNFO_OONZ9t68DwHGyA",
+  },
   title: "Gokulkannan S | Python Developer & Data Analysis Enthusiast",
   description:
     "Portfolio of Gokulkannan S, a B.Tech Artificial Intelligence and Data Science student focused on Python development, data analysis, and practical software projects.",
